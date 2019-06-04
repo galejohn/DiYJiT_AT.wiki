@@ -26,3 +26,51 @@ https://www.instructables.com/id/Wiring-3D-Printer-RAMPS-14/
 
 https://www.instructables.com/id/Configuring-Endstops-on-Ramps-14-with-Marlin-firmw/​
 
+
+Marlin firmware 1.1x build for arduino mega 2560 errors:
+
+Arduino: 1.8.8 (Windows Store 1.8.19.0) (Windows 10), Board: "Arduino/Genuino Mega or Mega 2560, ATmega2560 (Mega 2560)"
+
+Build options changed, rebuilding all
+C:\Users\TRUMAN~1\AppData\Local\Temp\ccUY8mAc.ltrans0.ltrans.o: In function `main':
+
+C:\Program Files\WindowsApps\ArduinoLLC.ArduinoIDE_1.8.19.0_x86__mdqgnx93n4wtt\hardware\arduino\avr\cores\arduino/main.cpp:43: undefined reference to `setup'
+
+C:\Program Files\WindowsApps\ArduinoLLC.ArduinoIDE_1.8.19.0_x86__mdqgnx93n4wtt\hardware\arduino\avr\cores\arduino/main.cpp:46: undefined reference to `loop'
+
+collect2.exe: error: ld returned 1 exit status
+
+exit status 1
+Error compiling for board Arduino/Genuino Mega or Mega 2560.
+
+This report would have more information with
+"Show verbose output during compilation"
+option enabled in File -> Preferences.
+
+ 
+
+JG update:
+
+I went here: 
+
+http://marlinfw.org/
+
+downloaded 1.1.x.zip
+
+unzipped it to a folder named Marlin-1.1.x on my desktop
+
+opened the Marlin-1.1.x\Marlin folder
+
+started Marlin.ino in Arduino 1.8.8
+
+and it verified OK​
+
+​​For testing, I'm using the tutorial here:
+
+https://www.instructables.com/id/Configuring-Endstops-on-Ramps-14-with-Marlin-firmw/​
+
+​​​I followed the link to download the Windows executable 
+
+
+
+
