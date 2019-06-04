@@ -118,3 +118,8 @@ HwPWM0.setResolution(10)
 HwPWM0.setClockDiv(PWM_PRESCALER_PRESCALER_DIV_1); // freq = 16Mhz
 
 This is high enough that the solenoids don't buzz.
+
+I talked with Robin today! The euphonium is shipped and the student is using it. His mom is going to shoot a video and send it to us. Robin is going to get a euphonium or a trumpet to adapt - we want to try side-mounting the actuators with a lever to press the valve.
+
+
+
